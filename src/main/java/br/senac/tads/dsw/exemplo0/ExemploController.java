@@ -20,4 +20,9 @@ public class ExemploController {
         return json;
     }
 
+    @GetMapping("/v3")
+    public Exemplo gerarJsonV3() {
+        return new Exemplo(3, "Beltrana dos Santos", "beltrana@email.com");
+    }
+    
 }
